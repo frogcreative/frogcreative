@@ -7,7 +7,6 @@ Frog Creative
   **We build. We create. We innovate.**
 </p>
 
-⸻
 
 About Us
 
